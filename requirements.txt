@@ -1,0 +1,25 @@
+# AI Employee - Silver Tier Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+watchdog>=3.0.0
+playwright>=1.40.0
+
+# Google API Dependencies (for Gmail and Email MCP)
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.1.0
+google-api-python-client>=2.0.0
+
+# Scheduling (optional)
+schedule>=1.2.0
+
+# Environment Variables (optional)
+python-dotenv>=1.0.0
+
+# MCP Server Dependencies
+# (Included in Google API dependencies above)
+
+# After installing, run:
+# playwright install chromium
+# to install browser for WhatsApp and LinkedIn automation
